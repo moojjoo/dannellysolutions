@@ -312,3 +312,13 @@ footer { display: flex; justify-content: space-between; gap: 1rem; padding: 2rem
 .privacy-status { min-height: 1.5em; }
 .privacy-note { margin-bottom: .75rem; }
 .policy-links [hidden], .privacy-choice[hidden] { display: none; }
+
+/* Review product catalog */
+.review-products { grid-template-columns: repeat(auto-fit,minmax(min(100%,15rem),1fr)) !important; }
+.review-product { display:flex; flex-direction:column; gap:.5rem; }
+.review-product img,.review-kit img { display:block; width:100%; height:auto; border-radius:.8rem; }
+.review-product .button { margin-top:auto; text-align:center; }
+.review-price { font-size:1.65rem; font-weight:800; color:var(--text) !important; margin:.25rem 0; }
+.review-price small { font-size:.9rem; font-weight:500; }
+.review-kit { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:2rem; align-items:center; margin-top:1.5rem; }
+@media(max-width:700px){ .review-kit { grid-template-columns:1fr; } }
