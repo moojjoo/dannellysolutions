@@ -8,6 +8,7 @@ const ALLOWED_SERVICES = new Set([
   'Cloud/DevOps',
   'API/Integration',
   'AI enablement',
+  'Reputation management',
   'Other',
 ]);
 const ALLOWED_TIMELINES = new Set(['ASAP', '1-3 months', '3-6 months', '6+ months']);
