@@ -5,6 +5,10 @@ const contactForm = document.getElementById('contact-form');
 if (contactForm) {
 	const serviceField = contactForm.querySelector('#service-type');
 	if (serviceField) {
+		const requestedService = new URLSearchParams(window.location.search).get('service');
+		if (requestedService === 'reputation' && Array.from(serviceField.options).some(option => option.value === 'Reputation management')) {
+			serviceField.value = 'Reputation management';
+		}
 		for (const serviceLink of document.querySelectorAll('#services a[data-contact-service]')) {
 			serviceLink.addEventListener('click', (event) => {
 				if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
