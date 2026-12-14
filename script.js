@@ -9,6 +9,13 @@ if (contactForm) {
 		if (requestedService === 'reputation' && Array.from(serviceField.options).some(option => option.value === 'Reputation management')) {
 			serviceField.value = 'Reputation management';
 		}
+		if (requestedService === 'business-email' && Array.from(serviceField.options).some(option => option.value === 'Other')) {
+			serviceField.value = 'Other';
+			const summaryField = contactForm.querySelector('#project-summary');
+			if (summaryField) {
+				summaryField.placeholder = 'Business email setup: tell us your domain, how many users you need, and whether you have email to move.';
+			}
+		}
 		for (const serviceLink of document.querySelectorAll('#services a[data-contact-service]')) {
 			serviceLink.addEventListener('click', (event) => {
 				if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
