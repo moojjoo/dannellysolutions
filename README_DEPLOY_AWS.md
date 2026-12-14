@@ -83,10 +83,14 @@ The site now includes a contact form in index.html that posts JSON to a Lambda F
    - ses:SendEmail
    - CloudWatch Logs write permissions
 
-If packaging manually from the repository root:
-1. cd lambda
-2. zip -j contact-handler.zip contact-handler.mjs
-3. Upload contact-handler.zip in Lambda code settings
+When packaging manually, build and check the deployment ZIP from the repository root.
+
+```sh
+zip -X -j lambda/contact-handler-deploy.zip lambda/contact-handler.mjs
+node --test .github/qa/contact-package.test.cjs
+```
+
+Upload `lambda/contact-handler-deploy.zip` in Lambda code settings after the check passes.
 
 If you already have a Node.js 20.x function, upgrade the runtime in place:
 1. aws lambda update-function-configuration --function-name dannelly-contact-form --runtime nodejs24.x
