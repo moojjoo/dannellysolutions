@@ -312,3 +312,13 @@ footer { display: flex; justify-content: space-between; gap: 1rem; padding: 2rem
 .privacy-status { min-height: 1.5em; }
 .privacy-note { margin-bottom: .75rem; }
 .policy-links [hidden], .privacy-choice[hidden] { display: none; }
+
+/* Business email service */
+.capability-link { display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; color: var(--brand); font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
+.business-email { max-width: 75rem; margin-inline: auto; }
+.business-email .section { padding-block: clamp(1.5rem, 5vw, 4rem); }
+.business-email h1 { font-size: clamp(2.35rem, 6vw, 4.5rem); }
+.business-email h2 { font-size: clamp(1.55rem, 3vw, 2.25rem); }
+.business-email .price { color: var(--text); font-size: 1.2rem; }
+.business-email .primary-offer { border-color: rgba(110,231,249,.55); }
+.business-email .button { text-align: center; }
